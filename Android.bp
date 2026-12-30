@@ -23398,6 +23398,7 @@ cc_prebuilt_binary {
 cc_prebuilt_binary {
     name: "wfdservice",
     owner: "oneplus",
+    enabled: false,
     target: {
         android_arm: {
             srcs: [
